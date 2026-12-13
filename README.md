@@ -1,12 +1,18 @@
 ![Cover](./cover.png)
 
-# FilingSignal — SEC Form D Startup Funding, Form 4 Insider Cluster Buys & 8-K Events (REST API & 6-Tool MCP)
+# FilingSignal: SEC Form D Startup Funding, Form 4 Insider Cluster Buys, and 8-K Events (REST API and 6-Tool MCP)
 
 [![yun87457-web/sec-edgar-funding-insider-mcp MCP server](https://glama.ai/mcp/servers/yun87457-web/sec-edgar-funding-insider-mcp/badges/score.svg)](https://glama.ai/mcp/servers/yun87457-web/sec-edgar-funding-insider-mcp)
 [![FilingSignal MCP connector](https://glama.ai/mcp/connectors/io.github.yun87457-web/sec-edgar-funding-insider-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yun87457-web/sec-edgar-funding-insider-mcp)
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/yun87457-web/sec-edgar-funding-insider-mcp)
 
 Official SEC EDGAR XML/JSON extraction in pure Go — zero headless browsers, zero Cloudflare challenges, zero proxies. Built as an API-first alternative to paywalled Crunchbase/OpenInsider workflows.
+
+### Recent Updates (v1.2.1)
+- Added 6-worker concurrent XML fetching for Form D and Form 4 batches to speed up multi-filing lookups while respecting SEC rate limits.
+- Added Clay-ready Form D lead fields (`leadHeadline`, `relatedPersonNames`, `linkedinSearchUrl`) and fixed CEO priority ordering and Form 4 cluster-buy thresholds.
+- Free Apify accounts include $5/month in credit with `APIFY_TOKEN` (over 3,300 filings/month).
+- Run locally via `npx -y filingsignal-sec-edgar-mcp`.
 
 ## Live Interactive SEC Intelligence Explorer (Nov 2026 Open Dataset)
 
@@ -23,7 +29,7 @@ Explore our live snapshot of **33 SPV-filtered US startup Form D rounds**, **47 
 ## Install & Run Locally (Zero-Dependency 6-Tool Stdio MCP Server)
 
 ```bash
-npx -y github:yun87457-web/sec-edgar-funding-insider-mcp
+npx -y filingsignal-sec-edgar-mcp
 ```
 
 ```json
@@ -31,7 +37,7 @@ npx -y github:yun87457-web/sec-edgar-funding-insider-mcp
   "mcpServers": {
     "filingsignal-sec": {
       "command": "npx",
-      "args": ["-y", "github:yun87457-web/sec-edgar-funding-insider-mcp"],
+      "args": ["-y", "filingsignal-sec-edgar-mcp"],
       "env": { "APIFY_TOKEN": "YOUR_FREE_APIFY_TOKEN" }
     }
   }

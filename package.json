@@ -1,7 +1,7 @@
 {
   "name": "filingsignal-sec-edgar-mcp",
-  "version": "1.0.0",
-  "description": "Zero-dependency 6-tool MCP server for official SEC EDGAR Form D startup funding, VWAP-consolidated Form 4 insider & cluster buys, and Form 8-K EX-99.1 press releases.",
+  "version": "1.2.1",
+  "description": "6-tool MCP server for official SEC EDGAR Form D startup funding with SPV filtering, consolidated Form 4 insider cluster buys, and Form 8-K press releases.",
   "type": "module",
   "license": "MIT",
   "bin": {
@@ -34,4 +34,3 @@
   "homepage": "https://yun87457-web.github.io/sec-edgar-funding-insider-mcp/",
   "mcpName": "io.github.yun87457-web/sec-edgar-funding-insider-mcp"
 }
-

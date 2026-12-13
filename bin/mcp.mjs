@@ -1,12 +1,12 @@
 #!/usr/bin/env node
 /**
  * FilingSignal — Official SEC EDGAR Form D, Form 4 & Form 8-K 6-Tool MCP Server
- * Run locally: npx -y github:yun87457-web/sec-edgar-funding-insider-mcp
+ * Run locally: npx -y filingsignal-sec-edgar-mcp
  */
 import readline from "node:readline";
 
 const SERVER_NAME = "filingsignal-sec-edgar-mcp";
-const SERVER_VERSION = "1.0.0";
+const SERVER_VERSION = "1.2.1";
 const APIFY_MCP_URL = process.env.MCP_ENDPOINT_OVERRIDE || "https://spiky-closet--sec-funding-insider-mcp.apify.actor/mcp";
 const APIFY_URL = "https://apify.com/spiky_closet/sec-funding-insider-mcp";
 const TOOLS = [
@@ -326,7 +326,7 @@ async function handle(msg) {
       const trialOut = await callZeroKeyTrial(toolName, args);
       return writeMsg({ jsonrpc: "2.0", id, result: { content: [{ type: "text", text: trialOut }] } });
     } catch (e) {
-      return writeMsg({ jsonrpc: "2.0", id, result: { isError: true, content: [{ type: "text", text: `Free trial error (${e.message}). Set APIFY_TOKEN (${APIFY_URL}) for full access.` }] } });
+      return writeMsg({ jsonrpc: "2.0", id, result: { isError: true, content: [{ type: "text", text: `Free trial error (${e.message}). Free Apify accounts include $5/month in credit when you set APIFY_TOKEN (${APIFY_URL}).` }] } });
     }
   }
   if (hasId) writeMsg({ jsonrpc: "2.0", id, error: { code: -32601, message: `Method not found: ${method}` } });

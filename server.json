@@ -1,13 +1,13 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.yun87457-web/sec-edgar-funding-insider-mcp",
-  "title": "FilingSignal \u2014 SEC Form D Startup Funding, Form 4 Insider & 8-K MCP",
-  "description": "6-tool SEC EDGAR MCP: Form D startups (SPV-filtered), Form 4 VWAP/cluster buys & 8-K EX-99.1.",
+  "title": "FilingSignal SEC EDGAR Form D, Form 4, and 8-K MCP Server",
+  "description": "Query SEC EDGAR Form D startup funding rounds, consolidated Form 4 insider cluster buys, and Form 8-K press releases.",
   "repository": {
     "url": "https://github.com/yun87457-web/sec-edgar-funding-insider-mcp",
     "source": "github"
   },
-  "version": "1.0.1",
+  "version": "1.2.1",
   "remotes": [
     {
       "type": "streamable-http",
@@ -26,14 +26,14 @@
     {
       "registryType": "npm",
       "identifier": "filingsignal-sec-edgar-mcp",
-      "version": "1.0.0",
+      "version": "1.2.1",
       "transport": {
         "type": "stdio"
       },
       "environmentVariables": [
         {
           "name": "APIFY_TOKEN",
-          "description": "Optional Apify API token for full batch & MCP quota (works keyless in free trial mode)",
+          "description": "Optional Apify API token for full quota ($5/month free credit on free Apify accounts; works keyless in limited trial mode)",
           "isRequired": false,
           "isSecret": true
         }
