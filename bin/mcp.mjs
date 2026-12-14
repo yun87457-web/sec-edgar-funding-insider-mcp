@@ -6,7 +6,7 @@
 import readline from "node:readline";
 
 const SERVER_NAME = "filingsignal-sec-edgar-mcp";
-const SERVER_VERSION = "1.2.1";
+const SERVER_VERSION = "1.2.2";
 const APIFY_MCP_URL = process.env.MCP_ENDPOINT_OVERRIDE || "https://spiky-closet--sec-funding-insider-mcp.apify.actor/mcp";
 const APIFY_URL = "https://apify.com/spiky_closet/sec-funding-insider-mcp";
 const TOOLS = [
@@ -62,7 +62,14 @@ const TOOLS = [
       },
       "type": "object"
     },
-    "name": "search_startup_funding"
+    "name": "search_startup_funding",
+    "annotations": {
+      "title": "Search SEC Form D Startup Funding Rounds",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": true
+    }
   },
   {
     "description": "Search SEC Form 4 insider buys & sells with automatic VWAP partial-fill consolidation, % holdings delta, 10b5-1 exclusion, C-suite filter, and OTC major-exchange filter.",
@@ -113,7 +120,14 @@ const TOOLS = [
       },
       "type": "object"
     },
-    "name": "search_insider_trades"
+    "name": "search_insider_trades",
+    "annotations": {
+      "title": "Search SEC Form 4 Insider Trades",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": true
+    }
   },
   {
     "description": "Detect multi-insider open-market cluster buys (2+ distinct executives/directors buying the same stock) with joint-filer dedup and concurrent-sale guards.",
@@ -146,7 +160,14 @@ const TOOLS = [
       },
       "type": "object"
     },
-    "name": "find_insider_cluster_buys"
+    "name": "find_insider_cluster_buys",
+    "annotations": {
+      "title": "Find Multi-Insider SEC Form 4 Cluster Buys",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": true
+    }
   },
   {
     "description": "Search SEC Form 8-K corporate material events (all 33 official item codes) with automatic EX-99.1 press release exhibit discovery and clean text extraction.",
@@ -186,7 +207,14 @@ const TOOLS = [
       },
       "type": "object"
     },
-    "name": "search_corporate_events"
+    "name": "search_corporate_events",
+    "annotations": {
+      "title": "Search SEC Form 8-K Corporate Events",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": true
+    }
   },
   {
     "description": "Single-call public company SEC dossier returning CIK, exchange, recent 8-K material catalysts (with EX-99.1 excerpts), and consolidated open-market Form 4 trades.",
@@ -206,7 +234,14 @@ const TOOLS = [
       ],
       "type": "object"
     },
-    "name": "get_company_sec_dossier"
+    "name": "get_company_sec_dossier",
+    "annotations": {
+      "title": "Get Public Company SEC Dossier",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": true
+    }
   },
   {
     "description": "Fetch and clean the readable text of a specific SEC filing or EX-99.1/EX-10.1 exhibit by accessionNumber with token-budget clamping.",
@@ -233,7 +268,14 @@ const TOOLS = [
       ],
       "type": "object"
     },
-    "name": "get_filing_document"
+    "name": "get_filing_document",
+    "annotations": {
+      "title": "Get Clean SEC Filing or Exhibit Text",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": true
+    }
   }
 ];
 
