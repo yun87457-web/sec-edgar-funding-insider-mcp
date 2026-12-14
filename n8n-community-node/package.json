@@ -1,15 +1,39 @@
 {
   "name": "n8n-nodes-filingsignal-sec-edgar",
   "version": "1.0.0",
-  "description": "n8n community node scaffold for SEC EDGAR Form D, Form 4 & Form 8-K",
+  "description": "n8n community node for FilingSignal SEC EDGAR Form D startup funding, Form 4 insider cluster buys, and Form 8-K events",
   "keywords": [
     "n8n-community-node-package",
     "n8n",
+    "mcp",
     "sec-edgar",
     "form-d",
     "form-4",
-    "insider-trading"
+    "form-8k",
+    "insider-trading",
+    "startup-funding"
   ],
   "license": "MIT",
-  "homepage": "https://github.com/yun87457-web/sec-edgar-funding-insider-mcp"
+  "homepage": "https://github.com/yun87457-web/sec-edgar-funding-insider-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yun87457-web/sec-edgar-funding-insider-mcp.git"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/FilingSignalApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/FilingSignal/FilingSignal.node.js"
+    ]
+  },
+  "peerDependencies": {
+    "n8n-workflow": ">=1.0.0"
+  }
 }
