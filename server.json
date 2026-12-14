@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.yun87457-web/sec-edgar-funding-insider-mcp",
   "title": "FilingSignal SEC EDGAR Form D, Form 4, and 8-K MCP Server",
-  "description": "Query SEC EDGAR Form D startup funding rounds, consolidated Form 4 insider cluster buys, and Form 8-K press releases.",
+  "description": "Query SEC EDGAR Form D startups (SPV-filtered), Form 4 cluster buys, and 8-K press releases.",
   "repository": {
     "url": "https://github.com/yun87457-web/sec-edgar-funding-insider-mcp",
     "source": "github"
