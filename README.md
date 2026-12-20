@@ -7,6 +7,8 @@
 
 Official SEC EDGAR XML/JSON extraction in pure Go — zero headless browsers, zero Cloudflare challenges, zero proxies. Built as an API-first alternative to paywalled Crunchbase/OpenInsider workflows.
 
+> **Video Walkthrough:** [SEC EDGAR API Tutorial: Form D, Form 4 & 8-K](https://youtu.be/OqJYYcRUYWg)
+
 ### Recent Updates (v1.2.1)
 - Added 6-worker concurrent XML fetching for Form D and Form 4 batches to speed up multi-filing lookups while respecting SEC rate limits.
 - Added Clay-ready Form D lead fields (`leadHeadline`, `relatedPersonNames`, `linkedinSearchUrl`) and fixed CEO priority ordering and Form 4 cluster-buy thresholds.
