@@ -1,14 +1,14 @@
-# FilingSignal — All-in-One SEC EDGAR API & 13-Tool MCP Server (`v1.4.3`)
+# FilingSignal — All-in-One SEC EDGAR API & 13-Tool MCP Server (`v1.4`, npm `1.4.3`)
 
 ![Ours - FilingSignal v1.4.3 Head-to-Head SEC EDGAR Benchmark](https://raw.githubusercontent.com/yun87457-web/adpulse-mcp-servers/main/assets/benchmarks/sec-edgar-v143-comparison.png)
 
 [![yun87457-web/sec-edgar-funding-insider-mcp MCP server](https://glama.ai/mcp/servers/yun87457-web/sec-edgar-funding-insider-mcp/badges/score.svg)](https://glama.ai/mcp/servers/yun87457-web/sec-edgar-funding-insider-mcp)
 
-Browserless Go SEC EDGAR engine (`256 MB` RAM default, `$0` start fee, `$1.50/1K` Free / `$0.90/1K` Gold+, `$0` on empty/filtered) unifying **11 SEC EDGAR intelligence modes** and **13 Streamable HTTP MCP tools**: all SEC filings (`10-K`, `10-Q`, `S-1` IPO, `DEF 14A`, `20-F`, `6-K`) with round-robin multi-ticker & full-text search, TOC-filtered 10-K/10-Q narrative sections & overlapping RAG chunks, deterministic Year-over-Year `Item 1A` Risk Factor Diff (`$0` LLM), all-US XBRL Frames stock screener (`~4,500+` companies merging multiple GAAP revenue tags), normalized 3-statement XBRL financials (10-K + standalone quarterly FCF), SPV/REIT-filtered Form D startup funding leads, VWAP Form 4 insider trades & multi-executive cluster buys, Form 8-K events with `EX-99.1` press releases, Schedule 13D/13G activist stakes, and 48 MB streaming Form 13F-HR institutional portfolios (`$6.79T` BlackRock in `2.5s`).
+Browserless Go SEC EDGAR engine (`256 MB` RAM default, `$0` start fee, `$0.20/1K` Free / `$0.14/1K` Gold+, `$0` on empty/filtered) unifying **11 SEC EDGAR intelligence modes** and **13 Streamable HTTP MCP tools**: all SEC filings (`10-K`, `10-Q`, `S-1` IPO, `DEF 14A`, `20-F`, `6-K`) with round-robin multi-ticker & full-text search, TOC-filtered 10-K/10-Q narrative sections & overlapping RAG chunks, deterministic Year-over-Year `Item 1A` Risk Factor Diff (`$0` LLM), all-US XBRL Frames stock screener (`~4,500+` companies merging multiple GAAP revenue tags), normalized 3-statement XBRL financials (10-K + standalone quarterly FCF), SPV/REIT-filtered Form D startup funding leads, VWAP Form 4 insider trades & multi-executive cluster buys, Form 8-K events with `EX-99.1` press releases, Schedule 13D/13G activist stakes, and 48 MB streaming Form 13F-HR institutional portfolios (`$6.79T` BlackRock in `2.5s`).
 
 ## Direct Access Links
 
-- **Apify Store (Batch + Standby + 3,333 Free Filings/mo):** https://apify.com/spiky_closet/sec-funding-insider-mcp
+- **Apify Store (Batch + Standby + 25,000 Free Filings/mo):** https://apify.com/spiky_closet/sec-funding-insider-mcp
 - **RapidAPI Hub (REST API, Free Plan):** https://rapidapi.com/HYunLe/api/sec-edgar-form-d-funding-form-4-insider-8-k-api
 - **Interactive Explorer:** https://yun87457-web.github.io/sec-edgar-funding-insider-mcp/
 - **GitHub Showcase:** https://github.com/yun87457-web/sec-edgar-funding-insider-mcp
