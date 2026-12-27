@@ -1,31 +1,45 @@
 {
   "name": "n8n-nodes-filingsignal-sec-edgar",
-  "version": "1.0.0",
-  "description": "n8n community node for FilingSignal SEC EDGAR Form D startup funding, Form 4 insider cluster buys, and Form 8-K events",
+  "version": "2.0.0",
+  "description": "n8n community node for SEC EDGAR filings, XBRL financials, Form D rounds, Form 4 insider trades, 13F holdings, 8-K events, and 10-K risk diffs via RapidAPI",
   "keywords": [
     "n8n-community-node-package",
     "n8n",
-    "mcp",
     "sec-edgar",
     "form-d",
     "form-4",
     "form-8k",
+    "13f",
+    "xbrl",
     "insider-trading",
-    "startup-funding"
+    "filingsignal"
   ],
   "license": "MIT",
+  "author": {
+    "name": "AdPulse Labs",
+    "email": "hle62065@gmail.com"
+  },
   "homepage": "https://github.com/yun87457-web/sec-edgar-funding-insider-mcp",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yun87457-web/sec-edgar-funding-insider-mcp.git"
+    "url": "git+https://github.com/yun87457-web/sec-edgar-funding-insider-mcp.git",
+    "directory": "n8n-community-node"
   },
   "files": [
     "dist",
     "README.md",
     "LICENSE"
   ],
+  "scripts": {
+    "build": "n8n-node build && node -e \"const fs=require('fs'),p=require('path');for(const d of fs.readdirSync('nodes')){const f=p.join('nodes',d,d+'.node.json');if(fs.existsSync(f))fs.copyFileSync(f,p.join('dist',f));}\"",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "scan": "scan-community-package ."
+  },
   "n8n": {
     "n8nNodesApiVersion": 1,
+    "strict": true,
     "credentials": [
       "dist/credentials/FilingSignalApi.credentials.js"
     ],
@@ -33,7 +47,15 @@
       "dist/nodes/FilingSignal/FilingSignal.node.js"
     ]
   },
+  "dependencies": {},
   "peerDependencies": {
-    "n8n-workflow": ">=1.0.0"
+    "n8n-workflow": "*"
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "^1.7.4",
+    "@n8n/scan-community-package": "^1.9.0",
+    "eslint": "^9.29.0",
+    "n8n-workflow": "^3.7.3",
+    "typescript": "^5.9.2"
   }
 }

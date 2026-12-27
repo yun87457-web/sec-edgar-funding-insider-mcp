@@ -1,0 +1,18 @@
+{
+	"node": "n8n-nodes-filingsignal-sec-edgar.filingSignal",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Finance & Accounting", "Data & Storage"],
+	"resources": {
+		"primaryDocumentation": [
+			{
+				"url": "https://rapidapi.com/HYunLe/api/sec-edgar-form-d-funding-form-4-insider-8-k-api"
+			}
+		],
+		"credentialDocumentation": [
+			{
+				"url": "https://rapidapi.com/HYunLe/api/sec-edgar-form-d-funding-form-4-insider-8-k-api"
+			}
+		]
+	}
+}
