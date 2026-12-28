@@ -31,11 +31,5 @@ jobs:
         run: npm run lint
       - name: Static security scan
         run: npx @n8n/scan-community-package .
-      - name: Publish to npm with provenance
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
-        run: |
-          if [ -z "$NODE_AUTH_TOKEN" ]; then
-            unset NODE_AUTH_TOKEN
-          fi
-          npm publish --provenance --access public
+      - name: Publish to npm with OIDC trusted publishing
+        run: npm publish --provenance --access public
