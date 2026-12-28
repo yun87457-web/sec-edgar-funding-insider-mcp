@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-filingsignal-sec-edgar",
-  "version": "2.0.0",
+  "version": "2.0.2",
   "description": "n8n community node for SEC EDGAR filings, XBRL financials, Form D rounds, Form 4 insider trades, 13F holdings, 8-K events, and 10-K risk diffs via RapidAPI",
   "keywords": [
     "n8n-community-node-package",
