@@ -4,6 +4,20 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+  - package-ecosystem: "npm"
+    directory: "/n8n-community-node"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 0
+    ignore:
+      # Transitive devDependencies pinned by @n8n/node-cli@1.7.4 and
+      # @n8n/scan-community-package@1.9.0; overrides/resolutions are forbidden
+      # by @n8n/community-nodes/no-overrides-field. Runtime dependencies: {}.
+      - dependency-name: "uuid"
+      - dependency-name: "tmp"
+      - dependency-name: "domutils"
+      - dependency-name: "css-what"
+      - dependency-name: "minimatch"
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
