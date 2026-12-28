@@ -529,7 +529,23 @@ const TOOLS = [
 const TRIAL_URL = "https://filingsignal-trial.mcp-edge-trial.workers.dev";
 const FETCH_TIMEOUT_MS = 45000;
 
-const writeMsg = (m) => process.stdout.write(JSON.stringify(m) + "\n");
+function ensureStructuredContent(obj) {
+  const res = obj?.result;
+  if (!res || res.isError || res.structuredContent !== undefined || !Array.isArray(res.content)) {
+    return obj;
+  }
+  const txt = res.content.find((c) => c?.type === "text" && typeof c.text === "string")?.text;
+  if (!txt) return obj;
+  try {
+    const parsed = JSON.parse(txt);
+    if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
+      res.structuredContent = parsed;
+    }
+  } catch {}
+  return obj;
+}
+
+const writeMsg = (m) => process.stdout.write(JSON.stringify(ensureStructuredContent(m)) + "\n");
 
 async function proxyMcp(payload, token) {
   const res = await fetch(APIFY_MCP_URL, {
