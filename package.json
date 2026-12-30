@@ -1,6 +1,6 @@
 {
   "name": "filingsignal-sec-edgar-mcp",
-  "version": "1.2.2",
+  "version": "1.4.4",
   "description": "13-tool MCP server for official SEC EDGAR Form D startup funding with SPV filtering, Form 4 insider VWAP cluster buys, Form 8-K, XBRL 3-statement financials, 13D/13F, and 10-K/10-Q risk diffs.",
   "type": "module",
   "license": "MIT",
